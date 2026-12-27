@@ -63,5 +63,5 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "POSTS.json"), raw);
 
 console.log(
-  `Boost X edisi ${EDITION} siap submit: ${ids.length} quote ter-validasi [${ids.join(", ")}], POSTS.json disalin ke ${outputDir}.`,
+  `Boost X edisi ${EDITION} round 2 siap submit: ${ids.length} quote code-benar ter-validasi [${ids.join(", ")}], POSTS.json disalin ke ${outputDir}.`,
 );
